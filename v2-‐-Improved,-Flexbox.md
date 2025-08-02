@@ -1,7 +1,7 @@
 
 # HTML Section:
 
-``````
+``````html
         <div class="b-b wrapper-md" ng-show="!data.no_fields" aria-label="${Form}">
           <sp-cat-item item="::data.sc_cat_item"></sp-cat-item>
           <div ng-if="c.mandatory.length > 0" class="sc-cat-item-legend" ng-attr-role="{{c.isNative ? 'text' : undefined}}">
@@ -25,7 +25,7 @@
 
 # CSS
 
-``````
+``````css
 
 /* --- Custom form styling for justified right input boxes - Revised --- */
 
