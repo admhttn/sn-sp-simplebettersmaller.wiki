@@ -28,3 +28,37 @@ Replace the existing `<div>` that contains your form (the `b-b wrapper-md` block
     </form>
   </div>
 </div>
+`
+
+### Step 2: Add Custom CSS
+
+Add the following CSS rules to your widget's CSS editor. This code uses **Flexbox** to control the layout and styling of the form elements.
+
+#### CSS (New additions)
+```css
+/* --- Custom form styling to place labels on the left --- */
+
+/* Target the container and apply Flexbox to each form-group */
+.custom-form-container .form-group {
+    display: flex;
+    flex-direction: row;
+    align-items: baseline; /* Aligns the label text with the input field */
+}
+
+/* Set a fixed width for the label */
+.custom-form-container .form-group .control-label {
+    flex-basis: 150px; /* Adjust this value to change the label's width */
+    text-align: right; /* Aligns the label text to the right */
+    margin-right: 15px; /* Adds space between the label and the input */
+    padding-top: 5px; /* Adjusts vertical alignment */
+}
+
+/* Reduce the width of the input boxes */
+.custom-form-container .form-group .form-control {
+    width: 300px; /* Adjust this value to change the input box width */
+}
+
+/* Apply the same width to select boxes for consistency */
+.custom-form-container .form-group .sn-select-basic {
+    width: 300px;
+}
