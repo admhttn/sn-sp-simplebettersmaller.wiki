@@ -1,7 +1,7 @@
 
 # HTML Section:
 
-`
+``````
         <div class="b-b wrapper-md" ng-show="!data.no_fields" aria-label="${Form}">
           <sp-cat-item item="::data.sc_cat_item"></sp-cat-item>
           <div ng-if="c.mandatory.length > 0" class="sc-cat-item-legend" ng-attr-role="{{c.isNative ? 'text' : undefined}}">
@@ -19,12 +19,14 @@
           </div>
         </div>
 
-`
+``````
+
 
 
 # CSS
 
-`
+``````
+
 /* --- Custom form styling for justified right input boxes - Revised --- */
 
 /* Target each form field container */
@@ -51,6 +53,7 @@
     width: 100px; /* Set your desired input box width */
     flex-grow: 0; /* Prevents the input from growing */
 }
-`
+``````
+
 
 <img alt="image" src="https://github.com/user-attachments/assets/3fd6e717-3922-46ba-b95f-e0121d430358" />
