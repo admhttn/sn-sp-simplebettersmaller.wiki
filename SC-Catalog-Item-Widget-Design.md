@@ -76,7 +76,7 @@ Add the following CSS rules to your widget's CSS editor. This code uses **Flexbo
 
 
 
-<img width="2226" height="1740" alt="image" src="https://github.com/user-attachments/assets/c0431ddd-ea6f-4e06-8bca-962aeaf77132" />
+<img alt="image" src="https://github.com/user-attachments/assets/c0431ddd-ea6f-4e06-8bca-962aeaf77132" />
 
 <img width="2180" height="1194" alt="image" src="https://github.com/user-attachments/assets/89b180ef-0209-4acd-9dbb-19280a9d9d37" />
 
