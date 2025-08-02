@@ -13,22 +13,21 @@ First, we need to wrap the form fields in a new container `div`. This container 
 Replace the existing `<div>` that contains your form (the `b-b wrapper-md` block) with the following code. This introduces a new `div` with the class **`custom-form-container`**.
 
 #### Body HTML Template (Modified Snippet)
-```html
-<div class="b-b wrapper-md" ng-show="!data.no_fields" aria-label="${Form}">
-  <sp-cat-item item="::data.sc_cat_item"></sp-cat-item>
-  <div ng-if="c.mandatory.length > 0" class="sc-cat-item-legend" ng-attr-role="{{c.isNative ? 'text' : undefined}}">
-    <span class="fa fa-asterisk mandatory" title="${asterisk}" style="padding-right: .25rem">
-      <span class="sr-only">${asterisk}</span>
-    </span>
-    <span>${Indicates required}</span>
-  </div>
-  <div class="custom-form-container">
-    <form id="catalog-form">
-      <sp-model form-model="::data.sc_cat_item" mandatory="c.mandatory"></sp-model>
-    </form>
-  </div>
-</div>
-`
+`<div class="b-b wrapper-md" ng-show="!data.no_fields" aria-label="${Form}">`
+  `<sp-cat-item item="::data.sc_cat_item"></sp-cat-item>`
+  `<div ng-if="c.mandatory.length > 0" class="sc-cat-item-legend" ng-attr-role="{{c.isNative ? 'text' : undefined}}">`
+    `<span class="fa fa-asterisk mandatory" title="${asterisk}" style="padding-right: .25rem">`
+      `<span class="sr-only">${asterisk}</span>`
+    `</span>`
+    `<span>${Indicates required}</span>`
+  `</div>`
+  `<div class="custom-form-container">`
+    `<form id="catalog-form">`
+      `<sp-model form-model="::data.sc_cat_item" mandatory="c.mandatory"></sp-model>`
+    `</form>`
+  `</div>`
+`</div>`
+
 
 ### Step 2: Add Custom CSS
 
