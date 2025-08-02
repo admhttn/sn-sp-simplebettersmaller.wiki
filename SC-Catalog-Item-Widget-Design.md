@@ -13,20 +13,22 @@ First, we need to wrap the form fields in a new container `div`. This container 
 Replace the existing `<div>` that contains your form (the `b-b wrapper-md` block) with the following code. This introduces a new `div` with the class **`custom-form-container`**.
 
 #### Body HTML Template (Modified Snippet)
-`<div class="b-b wrapper-md" ng-show="!data.no_fields" aria-label="${Form}">`
-  `<sp-cat-item item="::data.sc_cat_item"></sp-cat-item>`
-  `<div ng-if="c.mandatory.length > 0" class="sc-cat-item-legend" ng-attr-role="{{c.isNative ? 'text' : undefined}}">`
-    `<span class="fa fa-asterisk mandatory" title="${asterisk}" style="padding-right: .25rem">`
-      `<span class="sr-only">${asterisk}</span>`
-    `</span>`
-    `<span>${Indicates required}</span>`
-  `</div>`
-  `<div class="custom-form-container">`
-    `<form id="catalog-form">`
-      `<sp-model form-model="::data.sc_cat_item" mandatory="c.mandatory"></sp-model>`
-    `</form>`
-  `</div>`
-`</div>`
+```html
+<div class="b-b wrapper-md" ng-show="!data.no_fields" aria-label="${Form}">
+  <sp-cat-item item="::data.sc_cat_item"></sp-cat-item>
+  <div ng-if="c.mandatory.length > 0" class="sc-cat-item-legend" ng-attr-role="{{c.isNative ? 'text' : undefined}}">
+    <span class="fa fa-asterisk mandatory" title="${asterisk}" style="padding-right: .25rem">
+      <span class="sr-only">${asterisk}</span>
+    </span>
+    <span>${Indicates required}</span>
+  </div>
+  <div class="custom-form-container">
+    <form id="catalog-form">
+      <sp-model form-model="::data.sc_cat_item" mandatory="c.mandatory"></sp-model>
+    </form>
+  </div>
+</div>
+```
 
 
 ### Step 2: Add Custom CSS
@@ -61,3 +63,13 @@ Add the following CSS rules to your widget's CSS editor. This code uses **Flexbo
 .custom-form-container .form-group .sn-select-basic {
     width: 300px;
 }
+```
+
+
+### How It Works
+
+* **`display: flex`**: This is the core of the solution. By applying Flexbox to the **`.form-group`** container, we enable powerful layout capabilities. The `form-group` is the standard Bootstrap class that wraps each field (label and input) on the page.
+* **`flex-direction: row`**: This tells Flexbox to arrange the child items—in this case, the label and the input field—horizontally, side-by-side.
+* **`align-items: baseline`**: This property ensures that the text of the label aligns perfectly with the text of the input field, creating a clean, professional look.
+* **`flex-basis: 150px`**: This CSS property sets the initial size of the label. The `150px` value gives a fixed width to the label, preventing it from growing or shrinking. You can easily change this value to make your labels wider or narrower.
+* **`width: 300px`**: This rule directly targets the input fields (**`.form-control`** and **`.sn-select-basic`**) and sets a new, reduced width. This is what makes your input boxes smaller.
