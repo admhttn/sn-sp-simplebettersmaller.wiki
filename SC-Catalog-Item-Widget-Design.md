@@ -73,3 +73,12 @@ Add the following CSS rules to your widget's CSS editor. This code uses **Flexbo
 * **`align-items: baseline`**: This property ensures that the text of the label aligns perfectly with the text of the input field, creating a clean, professional look.
 * **`flex-basis: 150px`**: This CSS property sets the initial size of the label. The `150px` value gives a fixed width to the label, preventing it from growing or shrinking. You can easily change this value to make your labels wider or narrower.
 * **`width: 300px`**: This rule directly targets the input fields (**`.form-control`** and **`.sn-select-basic`**) and sets a new, reduced width. This is what makes your input boxes smaller.
+
+
+
+<img width="2226" height="1740" alt="image" src="https://github.com/user-attachments/assets/c0431ddd-ea6f-4e06-8bca-962aeaf77132" />
+
+<img width="2180" height="1194" alt="image" src="https://github.com/user-attachments/assets/89b180ef-0209-4acd-9dbb-19280a9d9d37" />
+
+
+<img width="2150" height="1140" alt="image" src="https://github.com/user-attachments/assets/03277122-3df8-48ba-8150-f6e22452dd87" />
